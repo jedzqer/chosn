@@ -1,5 +1,15 @@
 # chosn
 
+> [!IMPORTANT]
+> **chosn 已由 [轻叙（Qingxu）](https://github.com/jedzqer/qingxu) 取代。** 后续更新将在轻叙发布。
+>
+> [下载轻叙（Android / Windows）](https://github.com/jedzqer/qingxu/releases) · [查看使用说明](https://github.com/jedzqer/qingxu#readme) · [反馈问题](https://github.com/jedzqer/qingxu/issues)
+
+打开轻叙，在侧栏选择「决策」，即可通过 OpenRouter 做是非判断、单选或多选。轻叙还支持评分和查看决策历史。
+
+<details>
+<summary>查看 chosn 旧版说明与开发文档</summary>
+
 周末去哪儿？午饭吃什么？出门要带伞吗？**chosn** 是一款帮你做日常选择的 Android App。写下问题和备选项，补上预算、时间或照片，就能看到决策模型给每个选项的概率，一眼看出它更倾向哪个、差距有多大。
 
 ## 试试这三个问题
@@ -45,3 +55,5 @@ App 使用 Expo、React Native 和 TypeScript，通过 `@openrouter/sdk` 调用 
 ## 许可证
 
 尚未选择。
+
+</details>
